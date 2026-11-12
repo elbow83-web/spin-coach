@@ -1,3 +1,5 @@
-SPIN COACH v2.3 — PWA
+SPIN COACH v2.4 — PWA
 Upload the contents of this ZIP to a GitHub repository root. Settings > Pages > Deploy from a branch > main / (root). Open the published HTTPS URL in Safari on iPhone/iPad, Share > Add to Home Screen (enable Open as Web App if offered). Launch while online once, then test in airplane mode. Android Chrome: menu > Install app/Add to Home screen.
 Spotify plays separately; no native remote or automatic sync in this version. Disable crossfade for manual timing. Keep app foregrounded and screen awake; wake lock depends on browser and OS. Export JSON from Android and import in Settings to transfer data (replaces current library); CSV imports add classes. Back up regularly: browser storage can be cleared. Example CSV included.
+
+UPDATE: Back up via Settings > Export JSON. Replace files in the existing repository (same URL). Open online, close and reopen the home screen app; check Settings for v2.4. Delete Class is in Class Builder; songs remain in the library. Tracks in use cannot be deleted.
