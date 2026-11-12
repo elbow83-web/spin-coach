@@ -1,0 +1,9 @@
+﻿class_name,track_number,song,artist,track_duration,cue_start,cue_duration,effort,rpm,rpe,resistance,position,hand_position,coaching_notes,countdown_warning,track_focus,theme,class_target,tags
+CSV Test Ride,1,Livin’ on a Prayer,Bon Jovi,250,0,60,Seated climb,62,5,MODERATE,SEATED,2,"Stay controlled, breathe",15,CLIMB,Rock,415,Rock
+CSV Test Ride,1,Livin’ on a Prayer,Bon Jovi,250,60,60,Standing climb,62,7,HEAVY,STANDING,3,"Stay controlled, breathe",15,CLIMB,Rock,415,Rock
+CSV Test Ride,1,Livin’ on a Prayer,Bon Jovi,250,120,90,Seated power,62,7,HEAVY,SEATED,2,"Stay controlled, breathe",15,CLIMB,Rock,415,Rock
+CSV Test Ride,1,Livin’ on a Prayer,Bon Jovi,250,210,40,Final climb,62,8,HEAVY,STANDING,3,"Stay controlled, breathe",15,CLIMB,Rock,415,Rock
+CSV Test Ride,2,Bleed It Out,Linkin Park,165,0,45,Tempo,90–95,5,MODERATE,SEATED,2,"Stay controlled, breathe",15,SPEED,Rock,415,Rock
+CSV Test Ride,2,Bleed It Out,Linkin Park,165,45,20,Attack,100–105,8,MODERATE,SEATED,2,"Stay controlled, breathe",15,SPEED,Rock,415,Rock
+CSV Test Ride,2,Bleed It Out,Linkin Park,165,65,60,Recovery,80–90,4,LIGHT,SEATED,2,"Stay controlled, breathe",15,SPEED,Rock,415,Rock
+CSV Test Ride,2,Bleed It Out,Linkin Park,165,125,40,Final push,95–105,8,MODERATE,SEATED,2,"Stay controlled, breathe",15,SPEED,Rock,415,Rock
